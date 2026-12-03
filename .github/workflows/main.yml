@@ -1,9 +1,10 @@
 name: hello workflow
-on: push
+on: workflow_dispatch
 jobs:
- say-hello:
-  runs-on: ubuntu-latest
-  steps:
-    run: |
-      echo this is devops class
-      echo this is multi step workflow
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print message
+        run: |
+          echo Github actions workflow dispatch
+          echo Multiline command

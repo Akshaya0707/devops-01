@@ -4,6 +4,6 @@ jobs:
  say-hello:
   runs-on: ubuntu-latest
   steps:
-     run: |
-       echo this is devops class
-       echo this is multi step workflow
+    run: |
+      echo this is devops class
+      echo this is multi step workflow

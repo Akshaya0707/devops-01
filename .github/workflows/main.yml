@@ -12,7 +12,6 @@ jobs:
       - name: Print a message
         run: echo Test success!
   push:
-    needs: test
     runs-on: ubuntu-latest
     steps:
       - name: Print a message
